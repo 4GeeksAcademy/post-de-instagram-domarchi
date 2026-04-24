@@ -1,0 +1,40 @@
+body{
+    background: lightgray;
+    margin: 0;
+}
+.post-image img {
+    width: 100%;
+    display: block;
+}
+.feed {
+    width: 500px;
+    margin: 20px auto;
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    
+}
+.post {
+    background: white;
+    margin-bottom: 30px;
+}
+.post-body {
+    padding: 10px;
+}
+.post-header h2 {
+    margin: 0;
+}
+header {
+    background: white;
+    padding: 10px 0;
+}
+.container {
+    width: 225px;
+    margin: 0 auto;
+}
+.post-body p {
+    font-size: 14px;
+}
